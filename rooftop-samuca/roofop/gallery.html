@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROOFTOP -Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="gallery.css">
+</head>
+<body>
+    <header id="topo">
+        <nav class="esq">
+            <a href="index.html">HOME</a>
+            <a href="menu.html">MENU</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+        <div class="logo">
+            <img src="imagens/logo.png" alt="Logo" class="logo-img">
+        </div>
+        <nav class="dir">
+            <a href="#">PAGES ▾</a>
+            <a href="blog.html">BLOG ▾</a>
+            <a href="gallery.html" class="active">GALLERY</a>
+        </nav>
+    </header>
+    <main id="principal">
+        <section class="hero-gal">
+            <div class="hero-txt">
+                <h1>IMAGE GALLERY</h1>
+                <hr>
+                <p><a href="index.html">HOME</a> &rarr; <a href="gallery.html">GALLERY</a></p>
+            </div>
+        </section>
+        <section class="grade">
+            <div class="col col-esq">
+                <div class="box-img">
+                    <img src="imagens/g1.jpg" alt="Sushi" class="img-l">
+                    <a href="#img1" class="over"><i class="fa-solid fa-plus"></i></a>
+                </div>
+                <div class="box-img">
+                    <img src="imagens/g3.jpg" alt="Macarons" class="img-m">
+                    <a href="#img3" class="over"><i class="fa-solid fa-plus"></i></a>
+                </div>
+            </div>
+            <div class="col">
+                <div class="box-img">
+                    <img src="imagens/g2.jpg" alt="Massa" class="img-m">
+                    <a href="#img2" class="over"><i class="fa-solid fa-plus"></i></a>
+                </div>
+                <div class="box-img">
+                    <img src="imagens/g4.jpg" alt="Peixe" class="img-l">
+                    <a href="#img4" class="over"><i class="fa-solid fa-plus"></i></a>
+                </div>
+            </div>
+        </section>
+        <div id="img1" class="modal"><a href="#" class="fechar"></a><img src="imagens/g1.jpg" alt="Sushi"></div>
+        <div id="img2" class="modal"><a href="#" class="fechar"></a><img src="imagens/g2.jpg" alt="Massa"></div>
+        <div id="img3" class="modal"><a href="#" class="fechar"></a><img src="imagens/g3.jpg" alt="Macarons"></div>
+        <div id="img4" class="modal"><a href="#" class="fechar"></a><img src="imagens/g4.jpg" alt="Peixe"></div>
+    </main>
+    <footer id="base">
+        <div class="base-topo">
+            <div class="base-col">
+                <h4>TOP PRODUCTS</h4>
+                <a href="#">Managed Website</a>
+                <a href="#">Manage Reputation</a>
+                <a href="#">Power Tools</a>
+                <a href="#">Marketing Service</a>
+            </div>
+            <div class="base-col">
+                <h4>QUICK LINKS</h4>
+                <a href="#">Jobs</a>
+                <a href="#">Brand Assets</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="base-col">
+                <h4>FEATURES</h4>
+                <a href="#">Jobs</a>
+                <a href="#">Brand Assets</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="base-col">
+                <h4>RESOURCES</h4>
+                <a href="#">Guides</a>
+                <a href="#">Research</a>
+                <a href="#">Experts</a>
+                <a href="#">Agencies</a>
+            </div>
+            <div class="base-col-news">
+                <h4>NEWSLETTER</h4>
+                <p>Stay update with our latest</p>
+                <div class="news-f">
+                    <input type="email" placeholder="Enter Email Address">
+                    <button>&rarr;</button>
+                </div>
+            </div>
+        </div>
+        <div class="base-fim">
+            <p>Copyright &copy; 2026 All rights reserved | This template is made with <span class="amarelo">&hearts;</span> by <a href="gallery.html" class="amarelo">Colorlib</a></p>
+            <div class="sociais">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-solid fa-basketball"></i></a>
+                <a href="#"><i class="fa-brands fa-behance"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
